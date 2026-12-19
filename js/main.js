@@ -57,3 +57,17 @@ $('room').addEventListener('click', e => {
   document.querySelectorAll('.grp.on').forEach(el => el.classList.remove('on'));
   $('card').classList.remove('show');
 });
+
+// 사이트 소개 창 (소개 · 교육적 의도 · 주요 기능)
+const info = $('info');
+const openInfo = () => { info.hidden = false; $('infoX').focus(); };
+const closeInfo = () => { info.hidden = true; $('infoBtn').focus(); };
+$('infoBtn').addEventListener('click', openInfo);
+$('infoX').addEventListener('click', closeInfo);
+info.addEventListener('click', e => { if (e.target === info) closeInfo(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !info.hidden) closeInfo(); });
+info.querySelectorAll('.itabs button').forEach(b => b.addEventListener('click', () => {
+  info.querySelectorAll('.itabs button').forEach(x => x.classList.toggle('on', x === b));
+  info.querySelectorAll('.ibody').forEach(p => { p.hidden = p.dataset.p !== b.dataset.t; });
+  info.querySelector('.infoBox').scrollTop = 0;
+}));
