@@ -6,10 +6,10 @@
 
 | 모둠 | 활동 | 상태 |
 |---|---|---|
-| 1 | 실험실 안전교육 | 만드는 중 |
-| 2 | 편광현미경 | [바로가기](https://taek31231.github.io/virtual_polarization_microscope/) (별도 저장소 `virtual_polarization_microscope`) |
-| 3 | 방전관과 분광기 | 만드는 중 |
-| 4 | 천체망원경 조립·정렬 + 태양 관측 | 만드는 중 |
+| 1 | 실험실 안전교육 | [바로가기](https://taek31231.github.io/virtual_lab_safety/) (`virtual_lab_safety`) |
+| 2 | 편광현미경 | [바로가기](https://taek31231.github.io/virtual_polarization_microscope/) (`virtual_polarization_microscope`) |
+| 3 | 방전관과 분광기 | [바로가기](https://taek31231.github.io/virtual_spectrum_tube/) (`virtual_spectrum_tube`) |
+| 4 | 천체망원경 조립·정렬 + 태양 관측 | [바로가기](https://taek31231.github.io/virtual_telescope/) (`virtual_telescope`) |
 | 5, 6 | 빈 자리 | |
 
 ## 실행
