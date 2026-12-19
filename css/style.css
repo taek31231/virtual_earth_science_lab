@@ -51,3 +51,17 @@ a:focus-visible, .grp:focus-visible { outline:3px solid #ffd34d; }
 
 @media (max-width:1000px) { .topbar .tag { display:none; } }
 @media (max-width:760px) { .topbar h1 span { display:none; } .card { width:92%; } }
+
+/* 휴대폰 세로: 실험실 그림이 작으니 설명 카드는 그림 아래 빈 곳에 (아래쪽 1·2모둠 책상을 가리지 않게) */
+@media (max-aspect-ratio: 1/1) {
+  .stage { overflow:visible; }
+  .card { top:calc(100% + 12px); bottom:auto; width:94%; font-size:15px; flex-wrap:wrap; }
+  .card .side { flex-direction:row; align-items:center; width:100%; justify-content:space-between; }
+  .card .go { padding:.7em 1.4em; }
+}
+/* 휴대폰 가로: 높이가 낮으니 카드는 위쪽(수납장 앞)에 작게, 설명 문단은 생략 */
+@media (min-aspect-ratio: 1/1) and (max-height: 520px) {
+  .card { top:2%; bottom:auto; width:min(72%, 640px); padding:.5em .8em; }
+  .card .about { display:none; }
+  .stage:has(.card.show) > .hint { display:none; }
+}
