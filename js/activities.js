@@ -4,8 +4,8 @@
 //  status  ready(들어갈 수 있음) | soon(만드는 중) | empty(빈 자리)
 //  href    활동 주소 (다른 저장소의 GitHub Pages 주소도 됨)
 export const GROUPS = [
-  { g: 1, tool: 'safety', status: 'soon', title: '실험실 안전교육', href: '',
-    sub: '보안경·실험복 · 소화기와 비상 샤워기 · 약품과 사고 대처',
+  { g: 1, tool: 'safety', status: 'ready', title: '실험실 안전교육', href: 'https://taek31231.github.io/virtual_lab_safety/',
+    sub: '안전 설비 찾기 · 보호장비 고르기 · 상황 카드 · 사고 대처 훈련 · 안전 서약',
     about: '모든 활동의 첫 단계예요. 지구과학실에서 위험한 것을 찾고, 사고가 나면 어떻게 하는지 익혀요.' },
   { g: 2, tool: 'microscope', status: 'ready', title: '편광현미경', href: 'https://taek31231.github.io/virtual_polarization_microscope/',
     sub: '조작 순서 · 개방니콜/직교니콜 · 암석 14종 관찰',
