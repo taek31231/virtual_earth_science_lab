@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>용산고 지구과학실 · 가상 실험 도구 익히기</title>
+<meta name="description" content="비싸거나 위험한 지구과학 실험 도구를 실제로 만지기 전에, 가상 지구과학실에서 조작법을 먼저 익혀요.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>용산고 지구과학실 <span>· 가상 실험 도구 익히기</span></h1>
+  <p class="hint">모둠 책상을 눌러 활동을 골라요</p>
+</header>
+<main class="stage">
+  <div id="room" class="room"></div>
+  <section id="card" class="card" aria-live="polite">
+    <span id="cardNum" class="num"></span>
+    <div class="txt">
+      <h2 id="cardTitle"></h2>
+      <p id="cardSub" class="sub"></p>
+      <p id="cardAbout" class="about"></p>
+    </div>
+    <div class="side">
+      <span id="cardStatus" class="status"></span>
+      <a id="cardGo" class="go" href="#">들어가기 →</a>
+    </div>
+  </section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
