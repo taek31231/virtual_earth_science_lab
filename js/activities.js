@@ -13,9 +13,9 @@ export const GROUPS = [
   { g: 3, tool: 'spectrum', status: 'ready', title: '방전관과 분광기', href: 'https://taek31231.github.io/virtual_spectrum_tube/',
     sub: '고전압 전원장치 다루기 · CD 분광기 관찰 · 디벗 촬영 · 미지 기체 맞히기',
     about: '방전관을 안전하게 바꿔 끼우며 수소·헬륨·네온·수은의 선 스펙트럼을 관찰하고, 찍은 사진은 「원소의 기원」에서 분석해요.' },
-  { g: 4, tool: 'telescope', status: 'soon', title: '천체망원경', href: '',
-    sub: '조립과 균형 · 파인더 정렬 · 배율 · 태양 관측(추가 활동)',
-    about: '삼각대부터 경통까지 조립하고 정렬해 달과 행성을 겨눠요. 추가 활동으로 필터를 끼워 태양 흑점을 관측해요.' },
+  { g: 4, tool: 'telescope', status: 'ready', title: '천체망원경', href: 'https://taek31231.github.io/virtual_telescope/',
+    sub: '적도의 조립과 균형 · 남산타워로 초점·파인더 정렬 · 태양필터로 흑점 관측 · 정리',
+    about: '적도의식 굴절망원경을 순서대로 조립하고 균형을 맞춰요. 창밖 남산타워로 파인더를 정렬하고, 태양필터를 끼워 흑점을 찾아요.' },
   { g: 5, tool: 'empty', status: 'empty', title: '빈 자리', href: '', sub: '새 활동이 들어올 자리예요.', about: '' },
   { g: 6, tool: 'empty', status: 'empty', title: '빈 자리', href: '', sub: '새 활동이 들어올 자리예요.', about: '' },
 ];
